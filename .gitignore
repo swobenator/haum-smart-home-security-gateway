@@ -1,0 +1,43 @@
+#Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+#Node.js
+node_modules/
+dist/
+build/
+coverage/
+
+#Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+#Logs and packet captures
+*.log
+*.pcap
+*.pcapng
+logs/
+captures/
+data/raw/
+data/private/
+
+#Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Operating system
+.DS_Store
+Thumbs.db
